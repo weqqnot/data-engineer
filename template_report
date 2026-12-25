@@ -1,0 +1,71 @@
+# BÁO CÁO CÔNG VIỆC TUẦN – FRESHER
+
+## 1. Thông tin chung
+
+- **Họ và tên:**
+- **Nhóm công việc:**
+- **Mentor:**
+- **Thời gian báo cáo:** Từ ngày … đến ngày …
+- **Ngày gửi báo cáo:** …
+
+## 2. Kết quả công việc trong tuần
+
+| STT | Công việc được giao | Kết quả thực hiện | Trạng thái | Link tài liệu / Minh chứng |
+|---:|---|---|---|---|
+| 1 | | | Hoàn thành / Đang thực hiện / Chưa hoàn thành | |
+| 2 | | | Hoàn thành / Đang thực hiện / Chưa hoàn thành | |
+| 3 | | | Hoàn thành / Đang thực hiện / Chưa hoàn thành | |
+
+> Ghi rõ kết quả đầu ra đã hoàn thành; ưu tiên cung cấp link GitLab, tài liệu thiết kế, kết quả kiểm thử, log hoặc hình ảnh minh chứng.
+
+## 3. Công việc đang thực hiện / Tồn đọng
+
+| Công việc | Tiến độ (%) | Nội dung còn lại | Dự kiến hoàn thành |
+|---|---:|---|---|
+| | | | |
+| | | | |
+
+## 4. Khó khăn / Vướng mắc
+
+| STT | Khó khăn / Vướng mắc | Nguyên nhân | Đề xuất hỗ trợ |
+|---:|---|---|---|
+| 1 | | | |
+| 2 | | | |
+
+Nếu không có vướng mắc, ghi: **Không có**.
+
+## 5. Kế hoạch công việc tuần tiếp theo
+
+| STT | Công việc dự kiến | Kết quả đầu ra (Deliverables) | Thời hạn |
+|---:|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+
+## 6. Tự đánh giá
+
+- **Kiến thức / kỹ năng đã học được:**
+- **Nội dung cần cải thiện:**
+- **Đề xuất hỗ trợ từ Mentor:**
+
+---
+
+**Người báo cáo:** …
+
+## Hướng dẫn gửi báo cáo
+
+- **Tần suất:** Hàng tuần.
+- **Thời hạn:** Sáng thứ Sáu hàng tuần.
+- **Người nhận:** Mentor phụ trách.
+- **CC:** TienNV6.
+- **Hình thức:** Gửi email, sử dụng thống nhất template này.
+- **Nguyên tắc:** Báo cáo trung thực kết quả thực tế, nêu rõ đầu ra và đính kèm link minh chứng khi có.
+
+## Lưu ý khi viết báo cáo
+
+Báo cáo theo **kết quả đầu ra (Deliverables)**, không chỉ liệt kê hoạt động đã thực hiện.
+
+- Chưa tốt: “Tìm hiểu Airflow”.
+- Nên viết: “Đã triển khai Airflow, xây dựng DAG ETL mẫu, kiểm thử thành công và gửi link mã nguồn GitLab”.
+
+Mentor sử dụng báo cáo để theo dõi tiến độ, chất lượng công việc, khả năng chủ động, phối hợp và mức độ tiến bộ của Fresher.
